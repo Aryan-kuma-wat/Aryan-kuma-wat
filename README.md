@@ -36,7 +36,7 @@ Git · GitHub · Docker · Linux · SQLite · VS Code
 
 ## 🚀 Featured Projects
 
-### 🧠 ARC — Advanced Responsive Companion
+### 🧠 ARC — Action & Reasoning Core
 An AI-powered desktop automation system designed to understand user commands, plan actions, resolve applications, and execute workflows.
 
 **Focus:** AI-assisted automation · Command processing · Execution systems · Modular architecture

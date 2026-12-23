@@ -1,89 +1,33 @@
-# Hi, I'm Aryan Kumawat 👋
+# Aryan Kumawat
 
-### AI Engineer | Software Developer | Building Intelligent Systems
+Final-year Computer Science student (AI and ML) at SRM Institute of Science and Technology, Trichy, graduating in 2027. I'm building ARC, a desktop assistant that checks whether its own actions worked.
 
-I build software that combines **Artificial Intelligence, automation, and engineering** to solve real-world problems. I'm interested in developing intelligent applications, AI-powered workflows, automation systems, and software that goes beyond experimentation into practical implementation.
+I'm looking for AI and ML engineering internships and full-time roles.
 
-Currently exploring the intersection of **AI Agents, LLM applications, software engineering, and intelligent automation**.
+[LinkedIn](https://www.linkedin.com/in/aryan-kumawat-022911289/)
 
----
+## Projects
 
-## 🧠 About Me
+### [ARC](https://github.com/Aryan-kuma-wat/ARC)
+Turns typed commands into actions on a Windows desktop. It checks every step of a plan before running the first one, and reports whether each result was confirmed. More than 1,500 automated tests run on Windows for each change. In active development.
 
-- 🎓 Computer Science & Engineering student specializing in AI & Machine Learning
-- 🤖 Interested in AI agents, LLM-powered applications, and intelligent systems
-- ⚙️ Building automation tools, machine learning applications, and full-stack software
-- 🧪 Interested in turning ideas into functional, real-world products
-- 🌱 Continuously learning about system design, software architecture, and AI engineering
+*Python, Win32 API, Gemini API, GitHub Actions*
 
----
+### [FakeJob Shield](https://github.com/Aryan-kuma-wat/Fake-Internship-Detection)
+Marks scam warning signs in job postings, with the model running in the browser. Removing repeated postings and companies from the test cut average precision from 0.95 to 0.57, and the project reports the lower number. [Try it](https://aryan-kuma-wat.github.io/Fake-Internship-Detection/).
 
-## 🛠️ Tech Stack
+*Python, scikit-learn, JavaScript*
 
-### Languages
-Python · Java · JavaScript · TypeScript · SQL
+### [Chest X-ray analysis](https://github.com/Aryan-kuma-wat/Chest-X-ray)
+A FastAPI app that runs a pretrained DenseNet121 on chest X-rays and drafts a PDF report. A learning project, not a medical device.
 
-### AI / Machine Learning
-Machine Learning · Deep Learning · Scikit-learn · PyTorch · Pandas · NumPy
+*Python, TorchXRayVision, FastAPI, Gemini API, Docker*
 
-### Development
-React · Flask · Django · FastAPI · REST APIs
+### [FinScript compiler](https://github.com/Aryan-kuma-wat/Compiler)
+A compiler for a small language for financial calculations, from lexer and parser to LLVM code that runs natively.
 
-### Tools & Technologies
-Git · GitHub · Docker · Linux · SQLite · VS Code
+*Python, PLY, llvmlite*
 
----
+## Tools I use
 
-## 🚀 Featured Projects
-
-### 🧠 ARC — Action & Reasoning Core
-An AI-powered desktop automation system designed to understand user commands, plan actions, resolve applications, and execute workflows.
-
-**Focus:** AI-assisted automation · Command processing · Execution systems · Modular architecture
-
-### 🩻 Chest X-Ray Disease Detection
-A deep learning-based medical imaging application for classifying chest X-ray images and exploring AI-assisted disease detection.
-
-**Focus:** Computer Vision · Deep Learning · Image Classification
-
-### 🔎 Fake Internship Detection
-A machine learning application designed to analyze internship postings and identify potentially fraudulent opportunities.
-
-**Focus:** Machine Learning · Classification · Data Analysis
-
-### ⚙️ Compiler
-A compiler implementation exploring the fundamental stages of language processing, from lexical analysis and parsing to semantic analysis and code generation.
-
-**Focus:** Compiler Design · Language Processing · Software Engineering
-
----
-
-## 🎯 What I'm Currently Exploring
-
-- AI Agents & Agentic Systems
-- LLM Applications & AI Workflows
-- Intelligent Desktop Automation
-- Software Architecture & System Design
-- Backend Development & APIs
-- Building practical AI-powered products
-
-
-## 📊 GitHub Analytics
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aryan-kuma-wat&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-</p>
-
-
-## 🤝 Let's Connect
-<p align="center">
-  <a href="https://github.com/Aryan-kuma-wat">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/aryan-kumawat-022911289/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
-
-</div>
-
-> **Build. Experiment. Break things. Learn. Repeat.** 🚀
+Python, SQL, JavaScript, TypeScript, Java, PyTorch, scikit-learn, pandas, FastAPI, Flask, React, Docker, Linux, Git
